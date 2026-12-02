@@ -95,6 +95,18 @@
       nav{height:64px}
     }
     :focus-visible{outline:2px solid var(--accent);outline-offset:4px;border-radius:10px}
+  
+    [id]{scroll-margin-top:84px}
+    .work-levels{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px;margin-bottom:18px}
+    .work-levels h3,.featured h3{margin:0}
+    .work-levels p,.featured p,.featured dd{color:var(--muted)}
+    .level{display:inline-block;color:var(--accent);font-size:.85rem;font-weight:700;margin-bottom:8px}
+    .work-levels a{display:inline-block;text-decoration:underline;text-underline-offset:4px;margin-right:12px}
+    .featured{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center;border-color:rgba(34,211,238,.35);margin-bottom:18px}
+    .featured h3{font-size:clamp(1.7rem,4vw,2.5rem)}
+    .featured dl{display:grid;grid-template-columns:auto 1fr;gap:5px 16px}
+    .featured dd{margin:0}
+    @media(max-width:680px){.featured,.row-2{grid-template-columns:1fr}nav ul{gap:10px}nav{font-size:.88rem}.proj h3{overflow-wrap:anywhere}}
   </style>
 </head>
 <body>
@@ -118,13 +130,13 @@
         <div>
           <span class="badge">VR/AR Creator · 남서울대학교 가상현실학과</span>
           <h1>안녕하세요, <span class="k">신지우</span>입니다.<br>VR/AR 콘텐츠를 기획하고 개발합니다.</h1>
-          <p class="lead">언리얼 엔진과 유니티를 주로 사용하며, 블루프린트와 C#을 공부하고 있습니다. 사용자 경험 중심의 인터랙션과 몰입형 UX에 관심이 많습니다.</p>
+          <p class="lead">대표작 〈Exit Zone: Fire〉는 화재가 발생한 건물에서 대피 과정을 연습하는 혼합현실(MR) 콘텐츠입니다.</p>
           <div class="tagline" aria-label="기술 태그">
             <span class="pill">Unreal Engine</span><span class="pill">Unity</span><span class="pill">Blueprints</span><span class="pill">C#</span><span class="pill">VR · AR · MR</span>
           </div>
           <div class="cta">
-            <a class="btn" href="#projects">프로젝트 보기</a>
-            <a class="btn ghost" href="#contact">연락하기</a>
+            <a class="btn" href="#exit-zone">대표작 자세히 보기</a>
+            <a class="btn ghost" href="#projects">전체 프로젝트 보기</a>
           </div>
         </div>
         <div class="card" style="height:100%">
@@ -160,24 +172,14 @@
     <!-- SKILLS -->
     <section id="skills" aria-labelledby="skills-title">
       <h2 id="skills-title">역량</h2>
-      <div class="card" style="margin-bottom:12px">
-        <h3 style="margin:0 0 10px;font-size:1.02rem">엔진</h3>
-        <div class="skills-grid">
-          <div class="skill">Unreal Engine</div>
-          <div class="skill">Unity</div>
-          <div class="skill">VR · AR · MR</div>
-          <div class="skill">Cinematics / Sequencer</div>
-        </div>
+      <div class="work-levels">
+        <article class="card"><span class="level">프로젝트 적용</span><h3>Unreal Engine · Blueprints</h3><p>화재 대피 MR 콘텐츠에서 사용한 엔진과 비주얼 스크립팅 도구입니다.</p><a href="#exit-zone">Exit Zone: Fire</a></article>
+        <article class="card"><span class="level">프로젝트 적용</span><h3>Unity · C#</h3><p>Dark Wave에는 Unity와 C#을, Red &amp; Yellow에는 Unity를 사용했습니다.</p><a href="#dark-wave">Dark Wave</a><a href="#red-yellow">Red &amp; Yellow</a></article>
+        <article class="card"><span class="level">프로젝트 적용</span><h3>혼합현실(MR)</h3><p>가상현실과 증강현실을 결합한 화재 대피 교육 프로젝트를 경험했습니다.</p><a href="#exit-zone">Exit Zone: Fire</a></article>
+        <article class="card"><span class="level">학습 중</span><h3>VR 이동 · 상호작용</h3><p>잡기, 순간이동, 이동 방식 등 VR에서 사용하는 상호작용 패턴을 공부하고 있습니다.</p></article>
+        <article class="card"><span class="level">기초 학습</span><h3>셰이더</h3><p>셰이더의 기초를 공부하고 있습니다.</p></article>
       </div>
-      <div class="card" style="margin-bottom:12px">
-        <h3 style="margin:0 0 10px;font-size:1.02rem">프로그래밍</h3>
-        <div class="skills-grid">
-          <div class="skill">Blueprints</div>
-          <div class="skill">C#</div>
-          <div class="skill">C++</div>
-          <div class="skill">Shader 기초</div>
-        </div>
-      </div>
+      <p>기타 기술 · C++ · Cinematics / Sequencer</p>
       <div class="card">
         <h3 style="margin:0 0 10px;font-size:1.02rem">활동 · 수료 · 수상</h3>
         <div class="skills-grid">
@@ -192,21 +194,24 @@
     <!-- PROJECTS -->
     <section id="projects" aria-labelledby="projects-title">
       <h2 id="projects-title">프로젝트</h2>
-      <div class="projects">
-
-        <!-- 1번 프로젝트 -->
-        <a href="https://www.youtube.com/shorts/SPevowQVfV4" target="_blank" rel="noopener" class="card proj">
-          <img class="project-media" src="image/404.png" alt="VR Interaction Lab 미리보기">
-          <div style="display:flex;justify-content:space-between;align-items:center">
-            <h3>Exit Zone : Fire</h3>
-            <span class="pill">Unreal · Blueprints</span>
-          </div>
-          <p style="color:var(--muted);margin:6px 0 0">화재가 일어난 건물에서 무사히 탈출하는 VR과 AR을 섞은 MR 언리얼 교육용 컨텐츠.</p>
+      <article id="exit-zone" class="card featured" aria-labelledby="featured-title">
+        <a href="https://www.youtube.com/shorts/SPevowQVfV4" target="_blank" rel="noopener">
+          <img class="project-media" src="image/404.png" alt="Exit Zone: Fire 시연 영상 보기">
         </a>
-
+        <div>
+          <span class="level">대표작 · MR 교육</span>
+          <h3 id="featured-title">Exit Zone: Fire</h3>
+          <p>화재가 발생한 건물이 체험의 무대입니다. 체험자는 혼합현실 환경에서 건물 밖으로 대피하는 과정을 연습합니다.</p>
+          <dl><dt>체험 목표</dt><dd>화재 상황에서 안전하게 탈출하기</dd>
+            <dt>제작 기술</dt><dd>Unreal Engine · Blueprints</dd></dl>
+          <!-- 본인 담당, 제작 기간, 설계 결정은 확인 후 여기에 추가하세요. -->
+          <a class="btn" href="https://www.youtube.com/shorts/SPevowQVfV4" target="_blank" rel="noopener">시연 영상 보기 ↗</a>
+        </div>
+      </article>
+      <div class="projects">
         <!-- 2번 프로젝트 -->
-        <a href="https://youtu.be/FcMZDs63dms" target="_blank" rel="noopener" class="card proj">
-          <img class="project-media" src="image/DarkWave.jpg" alt="AR Utility Toolkit 미리보기">
+        <a id="dark-wave" href="https://youtu.be/FcMZDs63dms" target="_blank" rel="noopener" class="card proj">
+          <img class="project-media" src="image/DarkWave.jpg" alt="Dark Wave 시연">
           <div style="display:flex;justify-content:space-between;align-items:center">
             <h3>Dark Wave</h3>
             <span class="pill">Unity · C#</span>
@@ -215,20 +220,20 @@
         </a>
 
         <!-- 3번 프로젝트 -->
-        <a href="https://youtu.be/JcOUThTvffQ" target="_blank" rel="noopener" class="card proj">
-          <img class="project-media" src="image/Red.Png" alt="Project 3 미리보기">
+        <a id="red-yellow" href="https://youtu.be/JcOUThTvffQ" target="_blank" rel="noopener" class="card proj">
+          <img class="project-media" src="image/Red.Png" alt="Red &amp; Yellow 시연">
           <div style="display:flex;justify-content:space-between;align-items:center">
             <h3>Red & Yellow puzzle game</h3>
             <span class="pill">Unity</span>
           </div>
-          <p style="color:var(--muted);margin:6px 0 0">2d와 3d를 넘나드는 unity 게임.</p>
+          <p style="color:var(--muted);margin:6px 0 0">2D와 3D를 넘나들며 퍼즐을 푸는 Unity 게임.</p>
         </a>
 
         <!-- 4번 프로젝트 -->
-        <a href="https://youtu.be/plPCafb1Keo" target="_blank" rel="noopener" class="card proj">
-          <img class="project-media" src="image/AeroRush.Png" alt="Project 4 미리보기">
+        <a id="aerorush" href="https://youtu.be/plPCafb1Keo" target="_blank" rel="noopener" class="card proj">
+          <img class="project-media" src="image/AeroRush.Png" alt="AeroRush 시연">
           <div style="display:flex;justify-content:space-between;align-items:center">
-            <h3>AeroRush(개발중)</h3>
+            <h3>AeroRush (개발 중)</h3>
             <span class="pill">Unreal Engine</span>
           </div>
           <p style="color:var(--muted);margin:6px 0 0">Unreal Engine으로 개발한 멀티플레이 레이싱게임.</p>
@@ -244,8 +249,8 @@
       <div class="row-2">
         <div class="card">
           <ul style="color:var(--muted);line-height:1.9;margin:0">
-            <li>이메일: <a href="justine02a@naver.com">justine02a@naver.com</a></li>
-            <li>전화번호: <a href="01058703921" target="_blank" rel="noopener">010-5870-3921</a></li>
+            <li>이메일: <a href="mailto:justine02a@naver.com">justine02a@naver.com</a></li>
+            <li>전화번호: <a href="tel:01058703921">010-5870-3921</a></li>
           </ul>
         </div>
         <form class="card" onsubmit="event.preventDefault(); alert('메시지가 전송된 것으로 처리되었습니다. 실제 전송 로직은 별도의 백엔드가 필요합니다.');">
